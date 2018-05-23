@@ -1,5 +1,5 @@
-Welcome to the Garage48 Tech for Agriculture wiki!
+## Welcome to the Garage48 Tech for Agriculture wiki!
 
-Take a look at our challenges below/above.
+Take a look at our challenges:
 
-[test](https://github.com/alex-1121/g48-tech-for-agriculture/wiki/Mobile-app-for-soil-samples)
+* [Mobile app for soil samples](https://github.com/alex-1121/g48-tech-for-agriculture/wiki/Mobile-app-for-soil-samples)
