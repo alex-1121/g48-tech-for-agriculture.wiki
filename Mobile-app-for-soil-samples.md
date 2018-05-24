@@ -9,4 +9,4 @@ The soil samples have to be retaken from a field at least in five-year interval.
  - https://kls.pria.ee/kaart/
 
 **Soil fertility database:**  
-Agricultural Research Centre: ARC will provide csv file with 4 columns of data: sample ID; coordinate X, coordinate Y, year of sampling; Coordinate system L-EST97 epsg:3301
+ - Agricultural Research Centre: ARC will provide csv file with 4 columns of data: sample ID; coordinate X, coordinate Y, year of sampling; Coordinate system L-EST97 epsg:3301
