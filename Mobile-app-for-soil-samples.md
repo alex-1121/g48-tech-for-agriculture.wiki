@@ -1,4 +1,4 @@
-## Take a soil sample
+## Description
 
 A mobile app that informs/alerts farmers that the soil samples of a nearby field are out outdated and new samples have to be collected during this year.
 
