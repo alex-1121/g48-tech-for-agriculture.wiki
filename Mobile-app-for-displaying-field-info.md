@@ -1,8 +1,12 @@
-Mobile app for farmers, that displays information about fields and their borders. Information available: 
+## Description
+
+A mobile app for farmers, that has information about fields and displays their borders. Basically a map, with a graphical layer on top of it (each field could be clickable).
+
+**Details displayed about the field on click:**
  - Culture growing
  - Size of the field
- - Graphical layer on top of the map, displaying borders of the field
  - Field owner
 
-Necessary data is available from ARIB (PRIA) online map or WMS:
+## Necessary data:
+**Available from ARIB (PRIA) online map and WMS:**
  - http://www.pria.ee/et/pria/avaandmed
