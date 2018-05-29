@@ -1,7 +1,7 @@
 ## Welcome to the Garage48 Tech for Agriculture wiki!
 
 Take a look at challenges provided with our partners:
-* [Mobile app for soil samples](https://github.com/alex-1121/g48-tech-for-agriculture/wiki/Mobile-app-for-soil-samples)
+* [App for keeping soil samples up to date](https://github.com/alex-1121/g48-tech-for-agriculture/wiki/App-for-keeping-soil-samples-up-to-date)
 * [Mobile app for displaying field info](https://github.com/alex-1121/g48-tech-for-agriculture/wiki/Mobile-app-for-displaying-field-info)
 * [The bee habitat scanner](https://github.com/alex-1121/g48-tech-for-agriculture/wiki/The-Bee-Habitat-Scanner)
 * [Service for effective temperature calculation](https://github.com/alex-1121/g48-tech-for-agriculture/wiki/Service-for-effective-temperature-calculation)
