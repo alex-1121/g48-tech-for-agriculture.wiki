@@ -7,8 +7,10 @@ The soil samples have to be retaken from a field at least in five-year interval.
 ## Necessary data:
 **A data layer of agricultural parcels:**  
  - https://kls.pria.ee/kaart/
-
-**Soil fertility database from Agricultural Research Centre. Database will have:**  
+  
+**CSV with latest soil samples ([download link](https://www.dropbox.com/s/1ny1dl5zmo8l6s3/soilsample_years.csv?dl=0)):**
  - Sample ID 
  - Coordinate X, coordinate Y (coordinate system L-EST97 epsg:3301)
- - Year of sampling 
+ - Year of sampling  
+
+**Soil fertility database from Agricultural Research Centre. ([download link](https://www.dropbox.com/s/up3o90ty5q5xn5q/kultuur_mldsobivus.7z?dl=0))**  
