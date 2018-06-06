@@ -6,3 +6,4 @@ Take a look at challenges provided with our partners:
 * [The bee habitat scanner](https://github.com/alex-1121/g48-tech-for-agriculture/wiki/The-Bee-Habitat-Scanner)
 * [Service for effective temperature calculation](https://github.com/alex-1121/g48-tech-for-agriculture/wiki/Service-for-effective-temperature-calculation)
 * [App for displaying field info](https://github.com/alex-1121/g48-tech-for-agriculture/wiki/Mobile-app-for-displaying-field-info)
+* [Food waste reduction](https://github.com/alex-1121/g48-tech-for-agriculture/wiki/Food-waste-reduction)
